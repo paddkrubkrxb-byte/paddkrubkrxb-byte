@@ -1,51 +1,68 @@
-# สวัสดีครับ, ผม PADD 👋
-
-นักพัฒนาและผู้สร้างโปรเจกต์ที่ชอบเปลี่ยนไอเดียให้กลายเป็นเว็บไซต์ แอปพลิเคชัน และเกมที่ใช้งานได้จริง
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+web+apps+%26+games;Learning+by+creating;Turning+ideas+into+real+projects" alt="Typing SVG" />
+  <img src="https://raw.githubusercontent.com/paddkrubkrxb-byte/paddkrubkrxb-byte/main/assets/profile-banner.svg" alt="PADD — Developer and Creator" width="100%" />
 </p>
 
-## เกี่ยวกับผม
-
-- สร้างเว็บไซต์และระบบจัดการธุรกิจ
-- พัฒนาเกมและทดลองออกแบบประสบการณ์ผู้เล่น
-- สนใจเทคโนโลยี Cloud, Automation และ AI
-- เรียนรู้เทคโนโลยีใหม่ผ่านการลงมือทำโปรเจกต์จริง
-
-## โปรเจกต์ที่กำลังพัฒนา
-
-| โปรเจกต์ | รายละเอียด |
-|---|---|
-| **NajaWorld** | โปรเจกต์เกมที่เน้นโลก ตัวละคร และประสบการณ์การเล่น |
-| **Food TH** | เกมจำลองการทำอาหารและระบบจัดการออเดอร์ |
-| **ป๊าดด!! กรุบกรอบ** | ระบบบริหารจัดการร้านค้าและงานขาย |
-
-> โปรเจกต์บางรายการยังอยู่ระหว่างพัฒนาและอาจยังไม่เปิดเป็นสาธารณะ
-
-## เทคโนโลยีที่สนใจ
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,cloudflare,github,git,vscode" alt="Technology stack" />
-</p>
-
-## GitHub Stats
-
+<h1 align="center">PADD</h1>
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=paddkrubkrxb-byte&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=paddkrubkrxb-byte&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <strong>Developer · Builder · Problem Solver</strong><br/>
+  เปลี่ยนไอเดียให้กลายเป็นเว็บไซต์ ระบบ และเกมที่ใช้งานได้จริง
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=paddkrubkrxb-byte&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <a href="https://github.com/paddkrubkrxb-byte?tab=repositories">EXPLORE PROJECTS</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/paddkrubkrxb-byte">GITHUB PROFILE</a>
 </p>
-
-## ติดต่อและติดตาม
-
-- GitHub: [@paddkrubkrxb-byte](https://github.com/paddkrubkrxb-byte)
 
 ---
 
+## ABOUT
+
+ผมสนใจการสร้างผลิตภัณฑ์ดิจิทัลตั้งแต่การออกแบบประสบการณ์ผู้ใช้ ไปจนถึงระบบหลังบ้านและการนำขึ้นใช้งานจริง โดยเน้นการทดลอง สร้าง และพัฒนาต่อเนื่อง
+
+- **Web & Systems** — เว็บไซต์ แอปพลิเคชัน และระบบจัดการธุรกิจ
+- **Game Development** — โลกในเกม ระบบการเล่น และประสบการณ์ผู้เล่น
+- **Cloud & Automation** — โครงสร้างพื้นฐาน การทำงานอัตโนมัติ และการเชื่อมต่อบริการ
+- **Building with AI** — ใช้ AI เป็นเครื่องมือช่วยคิด ทดลอง และพัฒนา
+
+## FEATURED PROJECTS
+
+| PROJECT | WHAT I'M BUILDING | STATUS |
+|:--|:--|:--:|
+| **NajaWorld** | โลกเกมและระบบการเล่นที่มีตัวละคร สิ่งแวดล้อม และการจำลองชีวิต | PRIVATE |
+| **Food TH** | เกมจำลองการทำอาหาร วัตถุดิบ และระบบออเดอร์ลูกค้า | PRIVATE |
+| **ป๊าดด!! กรุบกรอบ** | ระบบบริหารร้านค้า การขาย และการจัดการธุรกิจ | PRIVATE |
+
+> โปรเจกต์ทั้งสามเป็น Repository ส่วนตัว จึงต้องได้รับสิทธิ์เข้าถึงก่อนจึงจะดูซอร์สโค้ดได้
+
+## TECH STACK & INTERESTS
+
 <p align="center">
-  <i>Build. Experiment. Improve. Repeat.</i>
+  <img src="https://img.shields.io/badge/HTML5-0B1220?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-0B1220?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-0B1220?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-0B1220?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-0B1220?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-0B1220?style=for-the-badge&logo=vite&logoColor=646CFF" alt="Vite" />
+  <img src="https://img.shields.io/badge/Cloudflare-0B1220?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+</p>
+
+## CURRENT FOCUS
+
+- พัฒนาเว็บแอปที่ใช้งานได้จริงและรองรับการเติบโต
+- สร้างระบบเกมที่มีรายละเอียดและการโต้ตอบมากขึ้น
+- ปรับปรุง UI/UX ให้ชัดเจน ลื่นไหล และใช้งานง่าย
+- เรียนรู้การออกแบบระบบ Cloud และการ Deploy
+
+## CONNECT
+
+<p align="center">
+  <a href="https://github.com/paddkrubkrxb-byte">
+    <img src="https://img.shields.io/badge/GitHub-paddkrubkrxb--byte-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>BUILD. EXPERIMENT. IMPROVE. REPEAT.</sub>
 </p>
