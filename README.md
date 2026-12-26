@@ -37,16 +37,7 @@
 
 ## TECH STACK & INTERESTS
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-0B1220?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-0B1220?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-0B1220?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-0B1220?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-0B1220?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-0B1220?style=for-the-badge&logo=vite&logoColor=646CFF" alt="Vite" />
-  <img src="https://img.shields.io/badge/Cloudflare-0B1220?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
-</p>
+`HTML` · `CSS` · `JavaScript` · `TypeScript` · `React` · `Vite` · `Cloudflare` · `GitHub` · `Git`
 
 ## CURRENT FOCUS
 
@@ -57,11 +48,7 @@
 
 ## CONNECT
 
-<p align="center">
-  <a href="https://github.com/paddkrubkrxb-byte">
-    <img src="https://img.shields.io/badge/GitHub-paddkrubkrxb--byte-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-  </a>
-</p>
+[GitHub — @paddkrubkrxb-byte](https://github.com/paddkrubkrxb-byte)
 
 <p align="center">
   <sub>BUILD. EXPERIMENT. IMPROVE. REPEAT.</sub>
